@@ -1,0 +1,20 @@
+=== EXPORTACIÓN COMPLETA ===
+Fecha: 2026-06-09T22:45:11.822626
+Total de registros: 3
+============================
+
+Cédula: 1713840567
+Nombre: Ligia
+Apellido: Quishipi
+Edad: 50
+----------------------------
+Cédula: 1727937334
+Nombre: Elias
+Apellido: Sigcho
+Edad: 19
+----------------------------
+Cédula: 1715891097
+Nombre: Luis
+Apellido: Sigcho
+Edad: 40
+----------------------------

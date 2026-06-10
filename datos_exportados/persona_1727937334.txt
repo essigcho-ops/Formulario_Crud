@@ -1,0 +1,7 @@
+=== DATOS DE LA PERSONA ===
+Cédula: 1727937334
+Nombre: Elias
+Apellido: Sigcho
+Edad: 19
+Fecha de registro: 2026-06-09T22:24:18.522515800
+===========================

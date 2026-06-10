@@ -1,0 +1,7 @@
+=== DATOS DE LA PERSONA ===
+Cédula: 1715891097
+Nombre: Luis
+Apellido: Sigcho
+Edad: 40
+Fecha de registro: 2026-06-09T22:44:57.442459600
+===========================

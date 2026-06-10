@@ -1,0 +1,6 @@
+=== DATOS DESDE MONGODB ===
+Cédula: 1715891097
+Nombre: Luis
+Apellido: Sigcho
+Edad: 40
+========================
